@@ -1,0 +1,18 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+
+.navbar{
+    position: relative;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(38, 102, 132);
+    padding: 10px 20px;
+}
+.nav-links{
+    display: flex;
+    gap: 25px;
+}

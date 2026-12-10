@@ -1,0 +1,2 @@
+hello there !! trhis is shruti
+cat g1.txt

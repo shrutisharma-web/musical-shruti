@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color:  #17152B;
+        color: white;
+        font-family: Arial, sans-serif;
+    }
+   .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+   }
+   /* .hero{
+    background-color: linear-gradient(135deg, #667eea, #764ba2);
+   } */
+   .hero {
+    background: linear-gradient(135deg, #36C1B6, #764ba2);
+    padding: 80px 40px;
+    border-radius: 20px;
+}
+.cards-container{
+    display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 20px;
+   padding: 20px;
+}
+.card-one{
+    background: linear-gradient(135deg,#833AB4,#FD1D1D,#FCB045);
+    border-radius: 20px;
+    padding: 20px 10px;
+
+}
+.card-two{
+    background: linear-gradient(135deg,#090979,#073395,#00D4FF);
+    border-radius: 20px;
+    padding: 20px 10px;
+}
+.card-three{
+    background: linear-gradient(135deg,#DB186D,#94BBE9,#0861C7);
+    border-radius: 20px;
+    padding: 20px 10px;
+}
+.card-four{
+    background: linear-gradient(135deg,#595BE7,#9853B7,#FC466B);
+    border-radius: 20px;
+    padding: 20px 10px;
+}
+.card {
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+@media (max-width: 600px) {
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+<body>
+    <nav class="navbar">
+        <h1 class="logo">Gradient.</h1>
+        <div class="nav-links">
+            <a href="#">HOME</a>
+             <a href="#">ABOUT</a>
+             <a href="#">CONTACT</a>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Make it Colorful.</h2>
+            <p>Explore the beauty of gradient and creative designs.</p>
+            <button>Explore More</button>
+        </div>
+    </section>
+    <section class="cards-section">
+        <h2>Explore Cards</h2>
+        <div class="cards-container">
+          <div class="card card-one">
+            <h3>Sunset</h3>
+          </div>
+          <div class="card card-two">
+            <h3>Lavender</h3>
+          </div>
+          <div class="card card-three">
+            <h3>Nature</h3>
+          </div>
+          <div class="card card-four">
+            <h3>Ocean</h3>
+          </div>
+
+
+        </div>
+    </section>
+    <footer class="footer">
+        <p>All rights reserved.</p>
+    </footer>
+
+    
+</body>
+</html>
